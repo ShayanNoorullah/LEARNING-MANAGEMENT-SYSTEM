@@ -73,7 +73,7 @@ Without Supabase, all data lives in each browser separately. With it, every devi
 
 5. Reload the app. **Settings → Data → Cloud sync** should show "Connected", and the table gets a row with id `sdc-learn-main`.
 
-The hosted deployment uses the Supabase project `idchielsujwfqhiwbsui` (shared with another app; SDC Learn only uses `sdc_learn_state`). Set `enabled: false` to run fully offline.
+The hosted deployment uses its own Supabase project `vapvkaxacfchkrzmkhvp`. Set `enabled: false` to run fully offline.
 
 ### 5a. Lock the data behind the server (required before real use)
 

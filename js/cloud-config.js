@@ -6,8 +6,8 @@
    3) Set enabled:false to run fully offline. */
 window.SDC_CLOUD_CONFIG = {
   enabled: true,
-  url: 'https://idchielsujwfqhiwbsui.supabase.co',
-  anonKey: 'sb_publishable_-vM6GOFTc5IwkY4Dhbuaqw_7v2z3bBk',
+  url: 'https://vapvkaxacfchkrzmkhvp.supabase.co',
+  anonKey: 'sb_publishable_7k6pckX6iDqFdEc4VNTpgw_e-3YIBCH',
   table: 'sdc_learn_state',
   stateId: 'sdc-learn-main'
 };
