@@ -52,7 +52,7 @@ Open **http://localhost:3000** and use a demo account (password `Demo@123`):
 | 🎓 Learner | `learner@sdclearn.demo` | My Courses — one class is live today |
 | 💼 Accounts Officer | `accounts@sdclearn.demo` | A custom role limited to fees |
 
-Live: **https://ead-university-portal-ten.vercel.app** · Full setup, Google sign-in, environment variables and deployment: **[SETUP.md](SETUP.md)** · Walkthroughs and troubleshooting: **[RUN.md](RUN.md)**
+Live: **https://lms.shayannoorullah.tech** · Full setup, Google sign-in, environment variables and deployment: **[SETUP.md](SETUP.md)** · Walkthroughs and troubleshooting: **[RUN.md](RUN.md)**
 
 ---
 
